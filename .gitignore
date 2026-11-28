@@ -1,0 +1,15 @@
+# Lokalna konfiguracja Claude / podglądu
+.claude/
+
+# Systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Edytory
+.vscode/
+.idea/
+*.swp
+
+# Node (gdyby kiedyś doszedł build)
+node_modules/
